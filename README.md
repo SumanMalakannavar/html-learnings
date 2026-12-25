@@ -28,3 +28,7 @@ Next Step
 After completing HTML fundamentals and practical exercises, start learning CSS (Cascading Style Sheets) to make webpages attractive and responsive.
 
 Goal: Build a strong foundation in HTML through continuous practice and real-world projects.
+
+## Co-Contributors
+
+This learning repository is maintained with contributions from [Suman and Srushti](CONTRIBUTORS.md).
